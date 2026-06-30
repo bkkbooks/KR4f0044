@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4f0044/WYG/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 慎
+  hash: sha256:a4d99a388ab2f89a8acce1c89503fee0902f74e876199b8a5acb6c0d1e7198d3
+metadata:
+  title: 敬業堂詩集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-11 17:48:18.084970'
+  source:
+    repository: kanripo
+    path: KR4f0044/KR4f0044_000.txt
+hash: sha256:a8278c1f25a7d2505510121628bb21ceeead636cc37f01f518eeb476e84097f7
